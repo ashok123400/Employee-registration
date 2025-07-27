@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "name": "sanjay",
+      "dob": "2025-07-08T18:30:00.000Z",
+      "email": "sanjay@gmail.com",
+      "phone": "7894561238",
+      "password": "sanjay",
+      "gender": "male",
+      "role": "Developer",
+      "dept": "Game Developer",
+      "exp": 5,
+      "address": "vgf",
+      "id": "f7ac"
+    },
+    {
+      "name": "lal",
+      "dob": "2025-07-06T18:30:00.000Z",
+      "email": "lal@gmail.com",
+      "phone": "4561237894",
+      "password": "lal",
+      "gender": "male",
+      "role": "Employee",
+      "dept": "Data Scientist",
+      "exp": 5,
+      "address": "gvghc",
+      "id": "38ad"
+    },
+    {
+      "id": "9d67",
+      "name": "raghul",
+      "dob": "2025-07-08T18:30:00.000Z",
+      "email": "raghuk@gmail.com",
+      "phone": "8794563218",
+      "password": "sfhrgfj",
+      "gender": "Male",
+      "role": "Developer",
+      "dept": "Full Stack Developer",
+      "exp": 8,
+      "address": "dgjtf"
+    }
+  ]
+}
