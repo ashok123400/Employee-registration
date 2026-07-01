@@ -6,16 +6,16 @@ import Search from './components/Search';
 import axios from 'axios';
 import dayjs from 'dayjs'
 
-
 const List1 = ({userdetail}) => {
   const navigate = useNavigate();
   const [users, setUsers] = useState([]);
   const [detail, setdetail] = useState(false);
   const [handle,sethandle] = useState([])
   const [searchs,setsearchs] =useState('')
- 
+
   useEffect(() => {
     console.log("list 1")
+    console.log(`${import.meta.env.VITE_API_URL}`)
     if(userdetail && userdetail.length > 0 ){
       console.log("list 2")
       setUsers(userdetail)
@@ -40,7 +40,7 @@ const List1 = ({userdetail}) => {
     const confirmDelete = window.confirm("Are you sure you want to delete this user?");
     if (!confirmDelete) return;
     try{
-    await axios.delete(`http://localhost:3500/users/${id}`);
+    await axios.delete(`${import.meta.env.VITE_API_URL}/users/${id}`);
     setUsers(users.filter((user) => user.id !== id))
     }
     catch{

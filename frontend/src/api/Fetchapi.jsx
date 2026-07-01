@@ -9,9 +9,11 @@ const Fetchapi = () => {
       const [fetchdata,setFetchdata]=useState([])
         const [fetcherror,setFetcherror] = useState('')
         const location = useLocation()
+        console.log(`Here : ${import.meta.env.VITE_API_URL}`);
         const getdata =async () =>{
             try{
-            const response=await axios.get('http://localhost:3500/users')
+            
+            const response = await axios.get(`${import.meta.env.VITE_API_URL}/users`)
             setFetchdata(response.data)
             setFetcherror(null)
             }

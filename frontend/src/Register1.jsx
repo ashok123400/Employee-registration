@@ -18,7 +18,7 @@ const Register1 = () => {
         console.log("register 1")
         if(id)
         {
-            axios.get(`http://localhost:3500/users/${id}`).then(
+            axios.get(`${import.meta.env.VITE_API_URL}/users/${id}`).then(
                 res => {
                     form.setFieldsValue({ ...res.data ,dob:dayjs(res.data.dob)})
                 }
@@ -35,9 +35,9 @@ const Register1 = () => {
             ...values,dob:values.dob.format("YYYY-MM-DD")
         }
     if (id) {
-      await axios.put(`http://localhost:3500/users/${id}`, values);
+      await axios.put(`${import.meta.env.VITE_API_URL}/users/${id}`, values);
     } else {
-      await axios.post('http://localhost:3500/users', values);
+      await axios.post(`${import.meta.env.VITE_API_URL}/users`, values);
     }
     navigate('/users');
   } catch (error) {

@@ -1,9 +1,12 @@
 package com.example.backend.model;
 
 import jakarta.persistence.*;
+
 import lombok.*;
 
 import java.time.LocalDate;
+
+import org.antlr.v4.runtime.misc.NotNull;
 
 @Entity
 @Data
@@ -14,7 +17,6 @@ public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-
     private String name;
     private LocalDate dob;
     private String email;
@@ -25,4 +27,5 @@ public class User {
     private String dept;
     private int exp;
     private String address;
+
 }
